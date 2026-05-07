@@ -2,18 +2,18 @@
 
 /* 초기화 */
 html {overflow-y:scroll;height:100%;min-width:320px}
-body {margin:0;padding:0;font-size:0.75em;background:#f8f8f8;height:100%;font-family:'Malgun Gothic', dotum, sans-serif}
+body {margin:0;padding:0;font-size:0.9375em;background:#f5f6f8;height:100%;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;-webkit-font-smoothing:antialiased;line-height:1.6;color:#222}
 html, h1, h2, h3, h4, h5, h6, form, fieldset, img {margin:0;padding:0;border:0}
-h1, h2, h3, h4, h5, h6 {font-size:1em;font-family:'Malgun Gothic', dotum, sans-serif}
+h1, h2, h3, h4, h5, h6 {font-size:1em;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;line-height:1.4}
 article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section {display:block}
 legend {position:absolute;font-size:0;line-height:0;text-indent:-9999em;overflow:hidden}
 label, input, button, select, img {vertical-align:middle}
-input, button {margin:0;padding:0;font-size:1em;font-family:'Malgun Gothic', dotum, sans-serif}
+input, button {margin:0;padding:0;font-size:1em;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
 button {cursor:pointer}
 input[type=text], input[type=password], input[type=submit], input[type=image], button {font-size:1em;-webkit-appearance:none}
-textarea, select {font-size:1em;font-family:'Malgun Gothic', dotum, sans-serif}
-textarea {border-radius:0;-webkit-appearance:none;font-family:'Malgun Gothic', dotum, sans-serif}
-select {margin:0;background:none;font-family:'Malgun Gothic', dotum, sans-serif}
+textarea, select {font-size:1em;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+textarea {border-radius:0;-webkit-appearance:none;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
+select {margin:0;background:none;font-family:'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif}
 p {margin:0;padding:0;word-break:break-all}
 hr {display:none}
 pre {overflow-x:scroll;font-size:1.1em}
@@ -98,10 +98,8 @@ box-shadow:0 0 5px rgba(100,100,100,0.2)}
 #wrapper:after {display:block;visibility:hidden;clear:both;content:""}
 #container {position:relative;min-height:300px}
 #container:after {display:block;visibility:hidden;clear:both;content:""}
-#container_title {font-size:1.2em;font-weight:bold;height:50px;padding:10px 15px;line-height:30px;background:#fff;color:#333;
--webkit-box-shadow:0 0 10px rgba(181, 181, 181, 0.4);
--moz-box-shadow:0 0 10px rgba(181, 181, 181, 0.4);
-box-shadow:0 0 10px rgba(181, 181, 181, 0.4);
+#container_title {font-size:1.1em;font-weight:700;height:50px;padding:10px 15px;line-height:30px;background:#fff;color:#111;letter-spacing:-0.02em;
+box-shadow:0 1px 3px rgba(0,0,0,0.08);
 }
 #container_title a {display:inline-block;margin-right:5px}
 .top {position:relative}
